@@ -1,3 +1,4 @@
 # English Versions
-[Home](https://github.com/kortniblini/Melodiya-Zakata/wiki/Home-English)
-[World](https://github.com/kortniblini/Melodiya-Zakata/wiki/World-English)
+# [Home](https://github.com/kortniblini/Melodiya-Zakata/wiki/Home-English)
+
+# [World](https://github.com/kortniblini/Melodiya-Zakata/wiki/World-English)
