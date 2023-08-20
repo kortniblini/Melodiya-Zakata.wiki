@@ -1,4 +1,4 @@
-# Russian Versions
+# Версии на русском языке
 ## [Home](https://github.com/kortniblini/Melodiya-Zakata/wiki)
 
 ## [Мир](https://github.com/kortniblini/Melodiya-Zakata/wiki/%D0%9C%D0%B8%D1%80)
