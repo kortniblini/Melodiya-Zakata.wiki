@@ -21,7 +21,7 @@ Completed subcategories:
 Completed:
 - Day 1
 
-## 08/21/2023
+## 21.08.2023
 ### Sessions
 #### [Session 4: Writing](https://github.com/kortniblini/Melodiya-Zakata/commit/bd05c61e6546385fdcbe468883613a8be6a5db3c)
 
