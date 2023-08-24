@@ -49,7 +49,7 @@ Started:
 Continued:
 - Day 3
 
-#### [Session 8: Написание](https://github.com/kortniblini/Melodiya-Zakata/commit/51aa23629a2c7d627b79d6e151a3bbf75a356e46) 
+#### [Session 8: Writing](https://github.com/kortniblini/Melodiya-Zakata/commit/51aa23629a2c7d627b79d6e151a3bbf75a356e46) 
 
 Continued:
 - Day 3
