@@ -41,9 +41,9 @@ Completed:
 
 Started:
 - Day 3
-## 23.08.2023 (Not on Github)
+## 23.08.2023
 - No work has been done
-## 24.08.2023 (Not on Github)
+## 24.08.2023
 ### Sessions
 #### Session 7: Writing
 Continued:
