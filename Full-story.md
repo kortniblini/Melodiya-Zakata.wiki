@@ -3,7 +3,7 @@
 - [Chapter 1](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#chapter-1)
     - [Day 1](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-1)
     - [Day 2](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-2)
-    - [Day 3](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-3-unfinished)
+    - [Day 3](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-3)
 ***
 
 # Chapter 1
@@ -283,7 +283,9 @@ We sat and ate dinner quietly, not much to talk about since we spent the day tog
 
 After dinner, we cleaned up the dishes and then I headed to bed, exhausted but happier than earlier. I went to sleep thinking of the nice moments of the day.
 ***
-## Day 3 (Unfinished)
+## Day 3
+**Note: Day 3 is currently unfinished.**
+
 I woke up at around 10:30. Stretching and yawning, I headed to the bathroom to splash cold water on my face. Yeah, that certainly woke me up. After that, I headed downstairs for breakfast.
 
 “Good morning,” my father greeted me as I came downstairs, “did you sleep well?”
@@ -392,35 +394,37 @@ Then, in a split second, she switched.
 
 I hesitated, unsure what to do.
 
-(Choice: 1, Agree to help her; 2, Refuse to help her)
+`(Choice: 1, Agree to help her; 2, Refuse to help her)`
 
-(Dialogue for 1:)
-I sighed, giving in.
+`(Dialogue for 1:)`
 
-“Fine.”
+`I sighed, giving in.`
 
-“Thank you.” Dad replied. “I’ll just continue shoveling. Take your time, both of ya.”
+`“Fine.”`
 
-We nodded and left towards the house.
+`“Thank you.” Dad replied. “I’ll just continue shoveling. Take your time, both of ya.”`
 
-(End of Dialogue for 1)
+`We nodded and left towards the house.`
 
-(Dialogue for 2:)
-“Dad, I really don’t want to.” I admitted.
+`(End of Dialogue for 1)`
 
-“Yan, you don’t get a choice in this matter. Just. Do. It.”
+`(Dialogue for 2:)`
 
-It surprised me to see dad so insistent on something. Then again, he’s always been a humanitarian type…
+`“Dad, I really don’t want to.” I admitted.`
 
-I sighed, giving in.
+`“Yan, you don’t get a choice in this matter. Just. Do. It.”`
 
-“Fine.”
+`It surprised me to see dad so insistent on something. Then again, he’s always been a humanitarian type…`
 
-“Thank you.” Dad replied. “I’ll just continue shoveling. Take your time, both of ya.”
+`I sighed, giving in.`
 
-We nodded and left towards the house.
+`“Fine.”`
 
-(End of Dialogue for 2)
+`“Thank you.” Dad replied. “I’ll just continue shoveling. Take your time, both of ya.”`
+
+`We nodded and left towards the house.`
+
+`(End of Dialogue for 2)`
 
 We entered the house. She took off her shoes.
 
