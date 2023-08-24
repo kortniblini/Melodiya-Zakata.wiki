@@ -1,4 +1,9 @@
 - [ENG Story Document](https://docs.google.com/document/d/1ploSPHO-G7FLgLx71Eck5rLUeQEiJbo1PRriUT0ti7g/edit?usp=sharing)
+# Contents Table
+- [Chapter 1](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#chapter-1)
+    - [Day 1](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-1)
+    - [Day 2](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-2)
+    - [Day 3](https://github.com/kortniblini/Melodiya-Zakata/wiki/Full-story#day-3-unfinished)
 ***
 
 # Chapter 1
