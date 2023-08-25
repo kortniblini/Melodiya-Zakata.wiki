@@ -53,3 +53,9 @@ Continued:
 
 Continued:
 - Day 3
+
+#### [Сессия 9: Writing](https://github.com/kortniblini/Melodiya-Zakata/commit/15fd1752dcd820578ec1c4b940d5275dec78c308) 
+
+
+Continued:
+- Day 3
