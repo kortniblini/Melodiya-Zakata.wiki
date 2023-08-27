@@ -63,3 +63,10 @@ Continued:
 - No work has been done
 ## 26.08.2023
 - No work has been done
+## 27.08.2023
+### Sessions
+#### [Session 10: Writing and Editing](https://github.com/kortniblini/Melodiya-Zakata/commit/1bbf0d1a5533c7b86c10aea3576dd5fc82f509b3)
+
+Continued:
+- Day 3
+- Edited some spelling errors
