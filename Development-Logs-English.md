@@ -59,3 +59,7 @@ Continued:
 
 Continued:
 - Day 3
+## 25.08.2023
+- No work has been done
+## 26.08.2023
+- No work has been done
